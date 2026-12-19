@@ -36,11 +36,11 @@ Phi Mu Epsilon Honorary National Mathematics Society
 
 ### FIVE RULE Rural Planning
 
-***Chief Data Scientist*** [2025 -- present]{.cvdate}
+***Chief Data Scientist, Artistic and Creative Director*** [2025 -- present]{.cvdate}
 
-I drafted comprehensive development plans, housing studies, and regional reports for clients, local governments, and economic development boards. With FIVE RULE, we became the first consultants in the United States to utilize the Quarto engine for planning and zoning administration.[^1]
+I draft comprehensive development plans, housing studies, and regional reports for clients, local governments, and economic development boards. I also am responsible for overseeing our map design. With FIVE RULE, we became the first consultants in the United States to utilize the Quarto engine for planning and zoning administration.[^1]
 
-[^1]: One example can be found [here](http://oxfordzoningregs.com).
+[^1]: One example can be found [here](https://five-rule-planning-cortland-nebraska-zoning-regulations.share.connect.posit.cloud).
 
 ### St. Louis Zoning Atlas
 

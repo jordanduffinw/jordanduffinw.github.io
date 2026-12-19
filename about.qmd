@@ -11,7 +11,7 @@ about:
 ---
 
 :::: {#hero-heading}
-Hi! I'm the Chief Data Scientist at FIVE RULE Rural Planning in Kearney, Nebraska. I have a Ph.D in Political Science from Washington University in St. Louis. In a previous life, I was also a survey research affiliate with the Weidenbaum Center on the Economy, Government, and Public Policy.
+Hi! I'm the Chief Data Scientist and Artistic and Creative Director at FIVE RULE Rural Planning in Kearney, Nebraska. I have a Ph.D in Political Science from Washington University in St. Louis. In a previous life, I was also a survey research affiliate with the Weidenbaum Center on the Economy, Government, and Public Policy.
 
 # My Research
 

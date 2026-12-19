@@ -1,3 +1,85 @@
 ---
 title: "Planning and Zoning"
 ---
+
+As FIVE RULE Rural Planning's Artistic and Creative Director, I'm responsible for making a lot of maps. Here are some highlights:
+
+### Cortland, Nebraska Official Interactive Zoning Map
+
+```{r setup, include=TRUE}
+#| echo: FALSE
+#| warning: FALSE
+#| message: FALSE
+knitr::opts_chunk$set(echo = TRUE)
+library(kableExtra)
+library(tidyverse)
+library(sf)
+library(mapview)
+
+mainColor <- "#90D5FF"
+mainColorDark <- "#8A817C"
+contrast1 <- "#a40707"
+contrast2 <- "#6600FF"
+typefaceDark <- "#0047AB"
+
+cortland <- read_sf(dsn = "files/shapefiles/cortland-shp-zoning-20251008/shp-zoning-20251008.shp")
+
+zoning <- cortland %>%
+  mutate(
+    Zoning = case_when(
+      zoning == "ag" ~ "AG-1",
+      zoning == "ag2" ~ "AG-2",
+      zoning == "r1" ~ "R-1",
+      zoning == "r2" ~ "R-2",
+      zoning == "r3" ~ "R-3",
+      zoning == "c1" ~ "C-1",
+      zoning == "c2" ~ "C-2",
+      zoning == "i" ~ "I",
+      zoning == "uz" ~ "Unzoned"
+    ) %>%
+      factor(
+        x = .,
+        levels = c(
+          "AG-1",
+          "AG-2",
+          "R-1",
+          "R-2",
+          "R-3",
+          "C-1",
+          "C-2",
+          "I",
+          "Unzoned"
+        )
+      )
+  ) %>%
+  select(PID, Zoning)
+
+mapview::mapview(
+  zoning,
+  zcol = "Zoning",
+  map.types = c("Esri.WorldImagery"),
+  col.regions = c(
+    "#A3FF73",
+    "#38A800",
+    "#FF7F7F",
+    "#FF0000",
+    "#A80000",
+    "#73FFDF",
+    "#005CE6",
+    "#FFAA00",
+    "#BEC8D1"
+  ),
+  alpha.regions = c(0.50),
+  alpha = 0.90,
+  lwd = 1.5,
+  layer.name = "Zoning"
+)
+```
+
+### Clearwater, Nebraska Existing Land Use
+
+![](files/maps/clearwater_elu_zoomed.png)
+
+### Verdigre, Nebraska Housing Condition Assessment
+
+![](files/maps/verdigre_housing_condition.png)
