@@ -28,7 +28,7 @@ this is stuff about my teaching
 
 # Other Fun Stuff
 
-I'm extremely good at playing a fake plastic guitar. See more in the Music tab):
+I'm extremely good at playing a fake plastic guitar.
 
 ```{=html}
 <style>

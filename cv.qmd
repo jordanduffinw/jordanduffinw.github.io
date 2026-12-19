@@ -79,15 +79,19 @@ I coached at a top-20 nationally ranked high school speech and debate team, wher
 ## Skills
 
 ### Computational Social Science
+
 I am trained in frequentist and Bayesian statistical methodology, emphasizing linear model approaches; in causal inference and machine learning techniques applied to both observational and experimental data; and in spatial econometrics and modeling of spatiotemporal lags in data. I specialize in working with geographically granular and highly localized data sets. For the Ph.D dissertation project, I engineered a novel methodology to geocode the entirety of voters in the United States ($n \sim 180$ million) on a single laptop computer.
 
 ### Software Proficiency
+
 I am proficient in ArcGIS Pro, LaTeX, Microsoft Office, Qualtrics, and R. I have limited experience in JavaScript, Python, and Stata. Across software platforms, I specialize in analyzing and visualizing data and results.
 
 ### Written and Oral Communication
+
 I have significant experience in writing peer-reviewed academic literature, public-facing white papers, and long-form research reports; furthermore, I am an **exceptional** oral communicator, including teaching and lecturing, podcast experience, and conference or community presentations, in both rehearsed and improvised settings. Moreover, I have [four years of training in oral communication theory and practice](https://comm.unl.edu/experiential-learning/speech-and-debate/), knowing precisely how and why oral communication techniques work where they do.
 
 ### Research Design
+
 I am skilled in designing, scaling, and implementing sophisticated research designs to answer complex research questions using various observational and experimental data.
 
 ### Project and Team Management

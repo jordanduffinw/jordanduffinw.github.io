@@ -10,6 +10,7 @@ website:
       - research.qmd
       - teaching.qmd
       - cv.qmd
+      - music.qmd
 
 format:
   html:

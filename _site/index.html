@@ -97,7 +97,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
-<span class="menu-text">research.html</span></a>
+<span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./teaching.html"> 
@@ -106,6 +106,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./cv.html"> 
 <span class="menu-text">Curriculum Vitae</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./music.html"> 
+<span class="menu-text">Guitar Hero</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -149,7 +153,7 @@ this is stuff about my teaching
 </section>
 <section id="other-fun-stuff" class="level1">
 <h1>Other Fun Stuff</h1>
-<p>I’m extremely good at playing a fake plastic guitar. See more in the Music tab):</p>
+<p>I’m extremely good at playing a fake plastic guitar.</p>
 <style>
 .video-holder {
   position: relative;
@@ -252,7 +256,7 @@ this is stuff about my teaching
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jordanduffinw\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

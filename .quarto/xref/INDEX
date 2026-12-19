@@ -6,12 +6,16 @@
     "index.html": "33a1f633"
   },
   "cv.qmd": {
-    "cv.html": "99de1741"
+    "cv.html": "99de1741",
+    "cv.pdf": "76bc5336"
   },
   "teaching.qmd": {
     "teaching.html": "32f186c6"
   },
   "research.qmd": {
     "research.html": "f9c82651"
+  },
+  "music.qmd": {
+    "music.html": "5a3807b6"
   }
 }
